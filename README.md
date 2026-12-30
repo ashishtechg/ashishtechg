@@ -1,10 +1,6 @@
 # Hi there 👋
 
-I'm a Principal AI Architect with 18+ years of experience across data and technology consulting. I help teams turn business challenges into practical AI solutions, from strategy and architecture through delivery.
-
-My current focus is on bridging the gaps in **enterprise GenAI, agentic AI, AI/ML engineering, and data platforms**.
-
-**If you are a AI-Native StartUp, GCC leader looking for AI FDE practitoner or Field Builder, Connect with me on AI Topics.**
+Ashish Jain has spent 18+ years in data and ai technology consulting, helping organizations turn business priorities into working systems. He works across AI strategy, architecture, and delivery, with a focus on enterprise GenAI, agentic AI, AI/ML engineering, and data platforms. He is especially interested in partnering with AI-native startups and GCC leaders on forward-deployed AI and field-building.
 
 ## Featured project
 
