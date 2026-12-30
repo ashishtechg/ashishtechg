@@ -2,7 +2,7 @@
 
 Ashish Jain has spent 18+ years in data and ai technology consulting, helping organizations turn business priorities into working systems. He works across AI strategy, architecture, and delivery, with a focus on enterprise GenAI, agentic AI, AI/ML engineering, and data platforms. 
 
-He is especially interested in partnering with AI-native startups and GCC leaders on forward-deployed AI as a field-building.
+He is especially interested in partnering with AI-native startups and GCC leaders on forward-deployed AI as a field builder.
 
 ## Featured project
 
