@@ -2,7 +2,9 @@
 
 I'm a Principal AI Architect with 18+ years of experience across data and technology consulting. I help teams turn business challenges into practical AI solutions, from strategy and architecture through delivery.
 
-My current focus is on **enterprise GenAI, agentic AI, AI/ML engineering, and data platforms**.
+My current focus is on bridging the gaps in **enterprise GenAI, agentic AI, AI/ML engineering, and data platforms**.
+
+# If you are a AI-Native StartUp, GCC leader looking for AI FDE Practice Leader or field Builder, Connect with me on AI Topics.
 
 ## Featured project
 
