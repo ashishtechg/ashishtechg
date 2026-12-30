@@ -6,7 +6,8 @@ My current focus is on **enterprise GenAI, agentic AI, AI/ML engineering, and da
 
 ## Featured project
 
-- [Account Takeover Fraud Detection](https://github.com/ashishtechg/ato-fraud-detection/tree/main/ato-fraud-detection)
+- [Account Takeover Fraud Detection](https://github.com/ashishtechg/ato-fraud-detection/tree/main/ato-fraud-detection) - A prototype for detecting account takeover fraud and supporting compliance review.
+- [Hello-Agent](https://github.com/ashishtechg/Hello-Agent) - A lightweight agentic RAG demo that answers questions using CSV data.
 
 ## Connect
 
