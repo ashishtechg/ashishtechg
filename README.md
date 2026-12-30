@@ -1,4 +1,4 @@
-# Hi, I'm Ashish Jain 👋
+# Hi there 👋
 
 I'm a Principal AI Architect with 18+ years of experience across data and technology consulting. I help teams turn business challenges into practical AI solutions, from strategy and architecture through delivery.
 
